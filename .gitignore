@@ -1,0 +1,25 @@
+# Unity生成フォルダ
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+
+# uloop出力
+/.uloop/outputs/
+
+# VisualStudio / Rider
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# macOS
+.DS_Store
+
+# JetBrains Rider
+.idea/
