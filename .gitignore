@@ -23,3 +23,14 @@
 
 # JetBrains Rider
 .idea/
+
+# Claude Code
+.claude/
+
+# Unity meta files（ソース管理任意）
+*.meta
+
+# Solution files
+*.slnx
+*.sln
+*.csproj
